@@ -1,0 +1,190 @@
+﻿방식,모형,부품 수,상세
+독립 핀,의자,28,B2f × 4 / B3f × 2 / B4f × 2 / back × 1 / pin × 16 / seat × 1 / short × 2
+독립 핀,테이블,17,B3f × 2 / B4f × 4 / long × 2 / pin × 8 / shelf × 1
+독립 핀,책장,43,B3f × 6 / B5f × 4 / long × 6 / pin × 24 / shelf × 3
+독립 핀,ㄱ,4,B3f × 2 / pin × 2
+독립 핀,ㄴ,4,B3f × 2 / pin × 2
+독립 핀,ㄷ,7,B3f × 3 / pin × 4
+독립 핀,ㄹ,13,B3f × 5 / pin × 8
+독립 핀,ㅁ,12,B3f × 4 / pin × 8
+독립 핀,ㅂ,12,B3f × 4 / pin × 8
+독립 핀,ㅅ,1,Vf × 1
+독립 핀,ㅇ,1,Of × 1
+독립 핀,ㅈ,4,B3f × 1 / Vf × 1 / pin × 2
+독립 핀,ㅊ,5,B3f × 1 / Vf × 1 / accent × 1 / pin × 2
+독립 핀,ㅋ,7,B3f × 3 / pin × 4
+독립 핀,ㅌ,10,B3f × 3 / B5f × 1 / pin × 6
+독립 핀,ㅍ,12,B3f × 2 / B4f × 2 / pin × 8
+독립 핀,ㅎ,5,B3f × 1 / Of × 1 / accent × 1 / pin × 2
+독립 핀,ㅏ,4,B2f × 1 / B3f × 1 / pin × 2
+독립 핀,ㅑ,7,B2f × 2 / B4f × 1 / pin × 4
+독립 핀,ㅓ,4,B2f × 1 / B3f × 1 / pin × 2
+독립 핀,ㅕ,7,B2f × 2 / B4f × 1 / pin × 4
+독립 핀,ㅗ,4,B2f × 1 / B3f × 1 / pin × 2
+독립 핀,ㅛ,7,B2f × 2 / B4f × 1 / pin × 4
+독립 핀,ㅜ,4,B2f × 1 / B3f × 1 / pin × 2
+독립 핀,ㅠ,7,B2f × 2 / B4f × 1 / pin × 4
+독립 핀,ㅡ,1,B3f × 1
+독립 핀,ㅣ,1,B3f × 1
+손볼트와 너트,의자,36,B2f × 4 / B3f × 2 / B4f × 2 / back × 1 / bolt × 16 / bridge × 8 / seat × 1 / short × 2
+손볼트와 너트,테이블,21,B3f × 2 / B4f × 4 / bolt × 8 / bridge × 4 / long × 2 / shelf × 1
+손볼트와 너트,책장,55,B3f × 6 / B5f × 4 / bolt × 24 / bridge × 12 / long × 6 / shelf × 3
+손볼트와 너트,ㄱ,5,B3f × 2 / bolt × 2 / bridge × 1
+손볼트와 너트,ㄴ,5,B3f × 2 / bolt × 2 / bridge × 1
+손볼트와 너트,ㄷ,9,B3f × 3 / bolt × 4 / bridge × 2
+손볼트와 너트,ㄹ,17,B3f × 5 / bolt × 8 / bridge × 4
+손볼트와 너트,ㅁ,16,B3f × 4 / bolt × 8 / bridge × 4
+손볼트와 너트,ㅂ,16,B3f × 4 / bolt × 8 / bridge × 4
+손볼트와 너트,ㅅ,1,Vf × 1
+손볼트와 너트,ㅇ,1,Of × 1
+손볼트와 너트,ㅈ,5,B3f × 1 / Vf × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅊ,6,B3f × 1 / Vf × 1 / accent × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅋ,9,B3f × 3 / bolt × 4 / bridge × 2
+손볼트와 너트,ㅌ,13,B3f × 3 / B5f × 1 / bolt × 6 / bridge × 3
+손볼트와 너트,ㅍ,16,B3f × 2 / B4f × 2 / bolt × 8 / bridge × 4
+손볼트와 너트,ㅎ,6,B3f × 1 / Of × 1 / accent × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅏ,5,B2f × 1 / B3f × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅑ,9,B2f × 2 / B4f × 1 / bolt × 4 / bridge × 2
+손볼트와 너트,ㅓ,5,B2f × 1 / B3f × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅕ,9,B2f × 2 / B4f × 1 / bolt × 4 / bridge × 2
+손볼트와 너트,ㅗ,5,B2f × 1 / B3f × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅛ,9,B2f × 2 / B4f × 1 / bolt × 4 / bridge × 2
+손볼트와 너트,ㅜ,5,B2f × 1 / B3f × 1 / bolt × 2 / bridge × 1
+손볼트와 너트,ㅠ,9,B2f × 2 / B4f × 1 / bolt × 4 / bridge × 2
+손볼트와 너트,ㅡ,1,B3f × 1
+손볼트와 너트,ㅣ,1,B3f × 1
+중력 쌓기,의자,158,plank × 158
+중력 쌓기,테이블,342,plank × 342
+중력 쌓기,책장,426,plank × 426
+중력 쌓기,ㄱ,4,plank × 4
+중력 쌓기,ㄴ,4,plank × 4
+중력 쌓기,ㄷ,6,plank × 6
+중력 쌓기,ㄹ,10,plank × 10
+중력 쌓기,ㅁ,8,plank × 8
+중력 쌓기,ㅂ,8,plank × 8
+중력 쌓기,ㅅ,4,plank × 4
+중력 쌓기,ㅇ,8,plank × 8
+중력 쌓기,ㅈ,6,plank × 6
+중력 쌓기,ㅊ,7,plank × 7
+중력 쌓기,ㅋ,6,plank × 6
+중력 쌓기,ㅌ,10,plank × 10
+중력 쌓기,ㅍ,10,plank × 10
+중력 쌓기,ㅎ,11,plank × 11
+중력 쌓기,ㅏ,3,plank × 3
+중력 쌓기,ㅑ,5,plank × 5
+중력 쌓기,ㅓ,3,plank × 3
+중력 쌓기,ㅕ,5,plank × 5
+중력 쌓기,ㅗ,3,plank × 3
+중력 쌓기,ㅛ,5,plank × 5
+중력 쌓기,ㅜ,3,plank × 3
+중력 쌓기,ㅠ,5,plank × 5
+중력 쌓기,ㅡ,2,plank × 2
+중력 쌓기,ㅣ,2,plank × 2
+반복 끼움,의자,204,tile × 204
+반복 끼움,테이블,264,tile × 264
+반복 끼움,책장,828,tile × 828
+반복 끼움,ㄱ,9,tile × 9
+반복 끼움,ㄴ,9,tile × 9
+반복 끼움,ㄷ,13,tile × 13
+반복 끼움,ㄹ,21,tile × 21
+반복 끼움,ㅁ,16,tile × 16
+반복 끼움,ㅂ,16,tile × 16
+반복 끼움,ㅅ,12,tile × 12
+반복 끼움,ㅇ,12,tile × 12
+반복 끼움,ㅈ,16,tile × 16
+반복 끼움,ㅊ,17,tile × 17
+반복 끼움,ㅋ,13,tile × 13
+반복 끼움,ㅌ,21,tile × 21
+반복 끼움,ㅍ,20,tile × 20
+반복 끼움,ㅎ,15,tile × 15
+반복 끼움,ㅏ,7,tile × 7
+반복 끼움,ㅑ,11,tile × 11
+반복 끼움,ㅓ,7,tile × 7
+반복 끼움,ㅕ,11,tile × 11
+반복 끼움,ㅗ,7,tile × 7
+반복 끼움,ㅛ,11,tile × 11
+반복 끼움,ㅜ,7,tile × 7
+반복 끼움,ㅠ,11,tile × 11
+반복 끼움,ㅡ,5,tile × 5
+반복 끼움,ㅣ,5,tile × 5
+판 클립,의자,20,B2c × 4 / B3c × 2 / B4c × 2 / clip × 8 / midback × 1 / seat × 1 / short × 2
+판 클립,테이블,13,B3c × 2 / B4c × 4 / clip × 4 / long × 2 / shelf × 1
+판 클립,책장,31,B3c × 6 / B5c × 4 / clip × 12 / long × 6 / shelf × 3
+판 클립,ㄱ,3,B3c × 2 / clip × 1
+판 클립,ㄴ,3,B3c × 2 / clip × 1
+판 클립,ㄷ,5,B3c × 3 / clip × 2
+판 클립,ㄹ,9,B3c × 5 / clip × 4
+판 클립,ㅁ,8,B3c × 4 / clip × 4
+판 클립,ㅂ,8,B3c × 4 / clip × 4
+판 클립,ㅅ,1,Vc × 1
+판 클립,ㅇ,1,Oc × 1
+판 클립,ㅈ,3,B3c × 1 / Vc × 1 / clip × 1
+판 클립,ㅊ,4,B3c × 1 / Vc × 1 / accent × 1 / clip × 1
+판 클립,ㅋ,5,B3c × 3 / clip × 2
+판 클립,ㅌ,7,B3c × 3 / B5c × 1 / clip × 3
+판 클립,ㅍ,8,B3c × 2 / B4c × 2 / clip × 4
+판 클립,ㅎ,4,B3c × 1 / Oc × 1 / accent × 1 / clip × 1
+판 클립,ㅏ,3,B2c × 1 / B3c × 1 / clip × 1
+판 클립,ㅑ,5,B2c × 2 / B4c × 1 / clip × 2
+판 클립,ㅓ,3,B2c × 1 / B3c × 1 / clip × 1
+판 클립,ㅕ,5,B2c × 2 / B4c × 1 / clip × 2
+판 클립,ㅗ,3,B2c × 1 / B3c × 1 / clip × 1
+판 클립,ㅛ,5,B2c × 2 / B4c × 1 / clip × 2
+판 클립,ㅜ,3,B2c × 1 / B3c × 1 / clip × 1
+판 클립,ㅠ,5,B2c × 2 / B4c × 1 / clip × 2
+판 클립,ㅡ,1,B3c × 1
+판 클립,ㅣ,1,B3c × 1
+단계 삽입,의자,20,B2r × 4 / B3r × 2 / B4r × 2 / back × 1 / seat × 1 / short × 2 / snap × 8
+단계 삽입,테이블,13,B3r × 2 / B4r × 4 / long × 2 / shelf × 1 / snap × 4
+단계 삽입,책장,31,B3r × 6 / B5r × 4 / long × 6 / shelf × 3 / snap × 12
+단계 삽입,ㄱ,3,B3r × 2 / snap × 1
+단계 삽입,ㄴ,3,B3r × 2 / snap × 1
+단계 삽입,ㄷ,5,B3r × 3 / snap × 2
+단계 삽입,ㄹ,9,B3r × 5 / snap × 4
+단계 삽입,ㅁ,8,B3r × 4 / snap × 4
+단계 삽입,ㅂ,8,B3r × 4 / snap × 4
+단계 삽입,ㅅ,1,Vr × 1
+단계 삽입,ㅇ,1,Or × 1
+단계 삽입,ㅈ,3,B3r × 1 / Vr × 1 / snap × 1
+단계 삽입,ㅊ,4,B3r × 1 / Vr × 1 / accent × 1 / snap × 1
+단계 삽입,ㅋ,5,B3r × 3 / snap × 2
+단계 삽입,ㅌ,7,B3r × 3 / B5r × 1 / snap × 3
+단계 삽입,ㅍ,8,B3r × 2 / B4r × 2 / snap × 4
+단계 삽입,ㅎ,4,B3r × 1 / Or × 1 / accent × 1 / snap × 1
+단계 삽입,ㅏ,3,B2r × 1 / B3r × 1 / snap × 1
+단계 삽입,ㅑ,5,B2r × 2 / B4r × 1 / snap × 2
+단계 삽입,ㅓ,3,B2r × 1 / B3r × 1 / snap × 1
+단계 삽입,ㅕ,5,B2r × 2 / B4r × 1 / snap × 2
+단계 삽입,ㅗ,3,B2r × 1 / B3r × 1 / snap × 1
+단계 삽입,ㅛ,5,B2r × 2 / B4r × 1 / snap × 2
+단계 삽입,ㅜ,3,B2r × 1 / B3r × 1 / snap × 1
+단계 삽입,ㅠ,5,B2r × 2 / B4r × 1 / snap × 2
+단계 삽입,ㅡ,1,B3r × 1
+단계 삽입,ㅣ,1,B3r × 1
+목봉,의자,28,B2w × 4 / B3w × 2 / B4w × 2 / back × 1 / peg × 16 / seat × 1 / short × 2
+목봉,테이블,17,B3w × 2 / B4w × 4 / long × 2 / peg × 8 / shelf × 1
+목봉,책장,43,B3w × 6 / B5w × 4 / long × 6 / peg × 24 / shelf × 3
+목봉,ㄱ,4,B3w × 2 / peg × 2
+목봉,ㄴ,4,B3w × 2 / peg × 2
+목봉,ㄷ,7,B3w × 3 / peg × 4
+목봉,ㄹ,13,B3w × 5 / peg × 8
+목봉,ㅁ,12,B3w × 4 / peg × 8
+목봉,ㅂ,12,B3w × 4 / peg × 8
+목봉,ㅅ,1,Vw × 1
+목봉,ㅇ,1,Ow × 1
+목봉,ㅈ,4,B3w × 1 / Vw × 1 / peg × 2
+목봉,ㅊ,5,B3w × 1 / Vw × 1 / accent × 1 / peg × 2
+목봉,ㅋ,7,B3w × 3 / peg × 4
+목봉,ㅌ,10,B3w × 3 / B5w × 1 / peg × 6
+목봉,ㅍ,12,B3w × 2 / B4w × 2 / peg × 8
+목봉,ㅎ,5,B3w × 1 / Ow × 1 / accent × 1 / peg × 2
+목봉,ㅏ,4,B2w × 1 / B3w × 1 / peg × 2
+목봉,ㅑ,7,B2w × 2 / B4w × 1 / peg × 4
+목봉,ㅓ,4,B2w × 1 / B3w × 1 / peg × 2
+목봉,ㅕ,7,B2w × 2 / B4w × 1 / peg × 4
+목봉,ㅗ,4,B2w × 1 / B3w × 1 / peg × 2
+목봉,ㅛ,7,B2w × 2 / B4w × 1 / peg × 4
+목봉,ㅜ,4,B2w × 1 / B3w × 1 / peg × 2
+목봉,ㅠ,7,B2w × 2 / B4w × 1 / peg × 4
+목봉,ㅡ,1,B3w × 1
+목봉,ㅣ,1,B3w × 1
